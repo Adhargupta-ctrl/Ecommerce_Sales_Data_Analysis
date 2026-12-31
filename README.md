@@ -37,6 +37,7 @@ An end-to-end data analytics project using the Brazilian Olist E-Commerce datase
 - Average delivery time was approximately 12 days.
 
 ## Tableau Dashboard
+![E-Commerce Sales Dashboard](Dashboard.png)
 The dashboard includes:
 - Sales and Order Trends
 - Payment Method Analysis
